@@ -1,10 +1,17 @@
 {%- comment -%}
   Freccia di ritorno sopra il titolo delle pagine dei corsi (front matter course_back: true), stile del blog.
-  Indirizzo ufficiale della pagina: sotto materials, quindi di norma "← materials". Dalla pagina teaching il link
-  aggiunge ?from=teaching: lo script mostra "← teaching" e passa l'indicazione anche al menu delle lingue.
+  Indirizzo ufficiale della pagina: sotto materials, quindi di norma "← materials". Se si arriva dalla pagina
+  teaching (in una qualsiasi lingua, anche aprendo il link in una nuova scheda) lo script mostra "← teaching",
+  riconoscendolo dalla pagina di provenienza (document.referrer). L'indicazione resta nella scheda
+  (sessionStorage, per corso) quando si cambia lingua, si ricarica o si torna indietro/avanti.
+  Nessun parametro nell'indirizzo: un solo URL per pagina. I vecchi link con ?from=teaching funzionano ancora
+  e il parametro viene tolto dalla barra degli indirizzi.
   Senza JavaScript resta "← materials". hreflang: il plugin delle lingue non riscrive questi indirizzi.
 {%- endcomment -%}
 {%- assign back = site.data[site.active_lang].courses_text.labels -%}
+{%- capture teaching_paths -%}
+  {%- for lang in site.languages -%}"{{ site.data[lang].courses_text.labels.back_teaching_url }}"{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}
+{%- endcapture -%}
 <p class="post-back">
   <a class="nav-back" data-back="materials" href="{{ back.back_materials_url }}" hreflang="{{ site.active_lang }}"
     >&larr; {{ back.back_materials -}}
@@ -15,16 +22,46 @@
 </p>
 <script>
   (function () {
-    if (new URLSearchParams(window.location.search).get('from') !== 'teaching') return;
     var box = document.currentScript.previousElementSibling;
+    var teachingPaths = [{{ teaching_paths }}];
+    var slug = function (p) {
+      var parts = decodeURIComponent(p).split('/').filter(Boolean);
+      return parts[parts.length - 1] || '';
+    };
+    var here = slug(window.location.pathname);
+    var key = 'courseBack';
+    var store = {
+      get: function () { try { return sessionStorage.getItem(key); } catch (e) { return null; } },
+      set: function (v) { try { v ? sessionStorage.setItem(key, v) : sessionStorage.removeItem(key); } catch (e) {} }
+    };
+
+    var ref = null;
+    try {
+      if (document.referrer) {
+        var r = new URL(document.referrer);
+        if (r.origin === window.location.origin) ref = r.pathname;
+      }
+    } catch (e) {}
+
+    var params = new URLSearchParams(window.location.search);
+    var legacy = params.get('from') === 'teaching';
+    var fromTeaching;
+    if (legacy || (ref !== null && teachingPaths.indexOf(decodeURI(ref)) !== -1 || teachingPaths.indexOf(ref) !== -1)) {
+      fromTeaching = true; // arrivo dalla pagina teaching (stessa scheda o nuova scheda)
+    } else if (ref === null || slug(ref) === here) {
+      fromTeaching = store.get() === here; // cambio lingua, ricarica, avanti/indietro, nuova scheda senza provenienza
+    } else {
+      fromTeaching = false; // arrivo da materials o da un'altra pagina del sito
+    }
+    store.set(fromTeaching ? here : null);
+
+    if (legacy) {
+      params.delete('from');
+      var q = params.toString();
+      history.replaceState(null, '', window.location.pathname + (q ? '?' + q : '') + window.location.hash);
+    }
+    if (!fromTeaching) return;
     box.querySelector('[data-back="materials"]').hidden = true;
     box.querySelector('[data-back="teaching"]').hidden = false;
-    document.addEventListener('DOMContentLoaded', function () {
-      document.querySelectorAll('.dropdown-item[data-lang]').forEach(function (a) {
-        var u = new URL(a.getAttribute('href'), window.location.href);
-        u.searchParams.set('from', 'teaching');
-        a.setAttribute('href', u.pathname + u.search);
-      });
-    });
   })();
 </script>

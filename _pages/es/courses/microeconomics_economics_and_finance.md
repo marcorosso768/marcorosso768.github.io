@@ -5,7 +5,7 @@ permalink: /materiales/ta_clef_microeconomics/
 title: microeconomics
 description: "<i>Materiales de las prácticas de Microeconomics, Licenciatura en Economics and Finance (CLEF), University of Bologna: slides de las prácticas, cada una disponible también con soluciones paso a paso. Los materiales están en inglés y se van sumando a medida que avanza el curso.</i>"
 meta_description: "Microeconomics (CLEF, University of Bologna): slides de las prácticas con soluciones paso a paso, en inglés."
-course_back: true # freccia sopra il titolo: ← materials, oppure ← teaching se si arriva da teaching (?from=teaching)
+course_back: true # freccia sopra il titolo: ← materials, oppure ← teaching se si arriva da teaching
 nav: false
 ---
 
