@@ -92,7 +92,7 @@
                   {%- if text.note %}
                     <span class="teaching-entry__note">({{ text.note }})</span>
                   {%- endif %}
-                  {%- if course.italian %}
+                  {%- if course.italian and texts.labels.italian %}
                     <span class="teaching-entry__note">({{ texts.labels.italian }})</span>
                   {%- endif %}
                 </h5>

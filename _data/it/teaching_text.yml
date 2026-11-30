@@ -29,8 +29,7 @@ labels:
     ba: "CL"
     ma: "LM"
     phd: "PhD"
-  # dopo il titolo dei corsi in italiano (campo italian)
-  italian: "in italiano"
+  # dopo il titolo dei corsi in italiano (campo italian): nella pagina italiana nessuna etichetta
 
 courses:
   empirical-methods-law-economics:
