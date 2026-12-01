@@ -14,7 +14,7 @@
 #   jel, bibtex: testo delle caselle JEL e Cite
 #   abstract / keywords qui solo se uguali in tutte le lingue; altrimenti nei file delle lingue
 #   publication: authors, year, title, url, journal, details (il mio nome, "Rosso M.", è in grassetto)
-#   thesis: degree (phd | master | bachelor), year, title
+#   thesis: degree (phd | master | bachelor), year, title, url (facoltativo: link del titolo, es. DOI su AMS Dottorato)
 
 sections:
   - key: jmp
@@ -200,6 +200,7 @@ entries:
     degree: "phd"
     year: "2026"
     title: "Essays in Political Economy and Crime Economics"
+    url: "https://doi.org/10.48676/unibo/amsdottorato/12548"
 
   thesis-master:
     icon: "thesis"

@@ -51,7 +51,11 @@
             {{ e.details | escape }}
           {%- when 'thesis' -%}
             <span class="visually-hidden">{{ site.data[site.active_lang].research_text.degrees[e.degree] }}: </span>
-            {{- e.title | escape -}}
+            {%- if e.url -%}
+              <a href="{{ e.url }}">{{ e.title | escape }}</a>
+            {%- else -%}
+              {{ e.title | escape }}
+            {%- endif -%}
           {%- else -%}
             {%- if e.url -%}
               <a href="{{ e.url }}">{{ e.title | escape }}</a>
