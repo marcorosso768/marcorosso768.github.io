@@ -289,6 +289,10 @@ introduction_to_behavioral_economics:
           title: "Social Dilemmas, Bargaining, Trust, and Public Goods"
           prefix: "Tutorial 4"
           solution: "tutorial_4_step_by_step.pdf"
+        - file: "tutorial_5.pdf"
+          title: "Volunteer’s Dilemma, Common Pool Resources, and Asset Markets"
+          prefix: "Tutorial 5"
+          solution: "tutorial_5_step_by_step.pdf"
 microeconomics:
   folder: /assets/teaching_material/instructor/clea_microeconomia/
   sections:
