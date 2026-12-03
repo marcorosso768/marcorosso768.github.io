@@ -114,21 +114,17 @@ entries:
     keywords: "crime; immigration; elections; news media; individual voting behavior."
   childbirth-turnout:
     abstract: >-
-      Childbirth is a temporary shock that hits two voters in one household. I ask how the resulting change in
-      turnout is distributed within the couple. I use administrative turnout records for four elections in Bologna
-      (2004–2013), linked to population registers that connect both parents to the same birth. Voting is in person
-      on fixed days, and the only accommodation around childbirth is a vote in hospital for the admitted patient. I
-      compare couples whose child is born just before the polling days with couples whose child is born just after.
-      The loss of votes comes mostly from births in the last week before the vote. Relative to couples whose child
-      is born in the four weeks after the vote, these couples cast 33.9 fewer votes per 100 couples, and the
-      probability that both parents vote is 23.6 points lower; father-only voting and abstention by both parents are
-      each about ten points more likely, while mother-only voting differs little; the rise in couples with no voter
-      is in line with what the two parents’ losses imply if the link between their decisions is unchanged. For
-      births eight to 28 days before the vote, the differences are much smaller. A second, descriptive design
-      follows couples around their first birth: in the first month after the birth their turnout is below their own
-      pre-birth level, and from three months onward the gap between the mother’s and the father’s turnout is back
-      near its pre-birth value, while joint voting stays slightly below it. Accommodations for voters around
-      childbirth should therefore be evaluated by their effect on the turnout of both parents.
+      In Italy, residents vote in person on fixed days, and around childbirth only the patient can vote in hospital.
+      I link exact birth dates from the population register to turnout records for mothers and their co-resident
+      partners, nearly always the child’s father, at four elections in Bologna (2004–2013), and measure how a birth
+      just before an election changes the turnout of the couple. Neither parent votes in 17 percent of couples whose
+      child is born in the week before the polling days, against 6 percent of couples whose child is born in the
+      four weeks after, and the probability that both parents vote is 23.6 points lower. These couples cast 33.9
+      fewer votes per 100 (23.8 fewer against births in the week after): mothers vote 21.0 percentage points less
+      and fathers 12.8 points less. Births eight to 28 days before the vote make much less difference. In a
+      descriptive comparison with the years before the birth, the gap between mothers and fathers is back near its
+      pre-birth level from three months onward. Fathers account for 38 percent of the lost votes, and no existing
+      accommodation covers them.
     keywords: "voter turnout; voting costs; childbirth; couples; household; gender; political participation."
   childcare-turnout:
     abstract: >-
