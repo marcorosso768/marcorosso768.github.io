@@ -124,19 +124,19 @@ entries:
     keywords: "criminalità; immigrazione; elezioni; mezzi di informazione; comportamento di voto individuale."
   childbirth-turnout:
     abstract: >-
-      In Italia si vota di persona in giorni prestabiliti e, attorno al parto, solo chi è ricoverato può votare in
-      ospedale. Collego le date di nascita esatte dell’anagrafe ai dati sulla partecipazione al voto delle madri e
-      dei loro partner conviventi, quasi sempre il padre del bambino, in quattro elezioni a Bologna (2004–2013), e
-      misuro come una nascita poco prima del voto modifichi la partecipazione della coppia. Nel 17 per cento delle
-      coppie il cui figlio nasce nella settimana precedente il voto non vota nessuno dei due genitori, contro il 6
-      per cento delle coppie il cui figlio nasce nelle quattro settimane successive, e la probabilità che votino
-      entrambi è inferiore di 23,6 punti. Queste coppie esprimono 33,9 voti in meno ogni 100 (23,8 in meno rispetto
-      alle nascite della settimana successiva): le madri votano 21,0 punti percentuali in meno e i padri 12,8 punti
-      in meno. Le nascite avvenute da otto a 28 giorni prima del voto contano molto meno. In un confronto
-      descrittivo con gli anni precedenti la nascita, dal terzo mese in poi il divario tra madri e padri torna
-      vicino al livello precedente. I padri rappresentano il 38 per cento dei voti persi, e nessuna delle misure
-      esistenti per facilitare il voto li riguarda.
-    keywords: "partecipazione elettorale; costi del voto; nascita; coppie; famiglia; genere; partecipazione politica."
+      Dove si vota di persona in giorni prestabiliti, la nascita di un figlio può tenere lontani dalle urne entrambi
+      i genitori. I tassi di partecipazione calcolati separatamente per madri e padri dicono quanti voti esprimono
+      in media le coppie, ma non quanto spesso non vota nessuno dei due genitori. Collego le date di nascita esatte
+      ai dati sulla partecipazione al voto delle madri e dei loro partner conviventi, quasi sempre il padre del
+      bambino, in quattro elezioni a Bologna (2004–2013). Non vota nessuno dei due partner nel 17 per cento delle
+      coppie con una nascita nella settimana precedente le elezioni e nel 6 per cento di quelle con una nascita
+      nelle quattro settimane successive. Con effetti fissi per elezione, stimo per il primo gruppo un calo di 33,9
+      voti ogni 100 coppie. La quota di coppie in cui votano entrambi è inferiore di 23,6 punti percentuali, mentre
+      quella in cui non vota nessuno è superiore di 10,3 punti, una differenza meno robusta alla correzione per test
+      multipli. I padri, che non possono votare in ospedale come accompagnatori, spiegano il 38 per cento del calo.
+      Se limito il gruppo di confronto alle nascite della settimana successiva alle elezioni, il calo è di 23,8 voti
+      ogni 100 coppie e l’aumento stimato dell’astensione congiunta è impreciso.
+    keywords: "partecipazione elettorale; costi del voto; nascita; coppie; famiglia; genere."
   childcare-turnout:
     abstract: >-
       Vivere vicino a un bene pubblico fornito a livello locale aumenta la partecipazione al voto delle famiglie che

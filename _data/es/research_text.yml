@@ -125,19 +125,20 @@ entries:
     keywords: "crimen; inmigración; elecciones; medios de comunicación; comportamiento electoral individual."
   childbirth-turnout:
     abstract: >-
-      En Italia se vota en persona en días fijos y, en torno al parto, solo quien está internado puede votar en el
-      hospital. Vinculo las fechas exactas de nacimiento del registro de población con los registros de
-      participación de las madres y de sus parejas convivientes, casi siempre el padre del bebé, en cuatro
-      elecciones en Bolonia (2004–2013), y mido cómo un nacimiento justo antes de una elección cambia la
-      participación de la pareja. En el 17 por ciento de las parejas cuyo hijo nace en la semana previa a la
-      votación no vota ninguno de los dos, frente al 6 por ciento de las parejas cuyo hijo nace en las cuatro
-      semanas posteriores, y la probabilidad de que voten ambos es 23,6 puntos menor. Estas parejas emiten 33,9
-      votos menos cada 100 (23,8 menos respecto de los nacimientos de la semana posterior): las madres votan 21,0
-      puntos porcentuales menos y los padres 12,8 puntos menos. Los nacimientos ocurridos entre ocho y 28 días antes
-      de la votación pesan mucho menos. En una comparación descriptiva con los años previos al nacimiento, a partir
-      del tercer mes la brecha entre madres y padres vuelve a acercarse a su nivel previo. Los padres explican el 38
-      por ciento de los votos perdidos, y ninguna de las facilidades existentes los alcanza.
-    keywords: "participación electoral; costos del voto; nacimiento; parejas; hogar; género; participación política."
+      Donde se vota en persona en días fijos, el nacimiento de un hijo puede alejar de las urnas a ambos
+      progenitores. Las tasas de participación calculadas por separado para madres y padres muestran cuántos votos
+      emiten en promedio las parejas, pero no cuán a menudo no vota ninguno de los dos. Vinculo las fechas exactas
+      de nacimiento con los registros de participación de las madres y de sus parejas convivientes, casi siempre el
+      padre del bebé, en cuatro elecciones en Bolonia, Italia (2004–2013). No vota ninguno de los dos en el 17 por
+      ciento de las parejas con un nacimiento en la semana previa a la elección y en el 6 por ciento de las que
+      tienen un nacimiento en las cuatro semanas posteriores. Con efectos fijos por elección, estimo un faltante de
+      33,9 votos cada 100 parejas en el primer grupo. La proporción de parejas en las que votan ambos es 23,6 puntos
+      porcentuales menor, mientras que la proporción en la que no vota ninguno es 10,3 puntos mayor, una diferencia
+      menos robusta al ajuste por comparaciones múltiples. Los padres, que no pueden votar en el hospital como
+      acompañantes, explican el 38 por ciento del faltante. Cuando limito el grupo de comparación a los nacimientos
+      de la semana posterior a la elección, el faltante es de 23,8 votos cada 100 parejas y el aumento estimado de
+      la abstención conjunta es impreciso.
+    keywords: "participación electoral; costos del voto; nacimiento; parejas; hogar; género."
   childcare-turnout:
     abstract: >-
       ¿Vivir cerca de un bien público provisto localmente aumenta la participación electoral de los hogares a los
