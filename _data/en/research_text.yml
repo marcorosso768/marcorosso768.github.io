@@ -121,10 +121,10 @@ entries:
       percent of couples with a birth in the week before the election and in 6 percent of those with a birth in the
       four weeks after. With election fixed effects, I estimate a shortfall of 33.9 votes per 100 couples in the
       first group. The share of couples in which both vote is 23.6 percentage points lower, while the share in which
-      neither votes is 10.3 points higher, a difference less robust to adjustment for multiple testing. Fathers, who
-      cannot vote in the hospital as accompanying partners, account for 38 percent of the shortfall. When I limit
-      the comparison group to births in the week after the election, the shortfall is 23.8 votes per 100 couples,
-      and the estimated increase in joint abstention is imprecise.
+      neither votes is 10.3 points higher, an estimate that is less robust to adjustment for multiple testing.
+      Fathers, who cannot vote in the hospital as accompanying partners, account for 38 percent of the shortfall.
+      When I limit the comparison group to births in the week after the election, the shortfall is 23.8 votes per
+      100 couples, and the estimated increase in joint abstention is imprecise.
     keywords: "voter turnout; voting costs; childbirth; couples; household; gender."
   childcare-turnout:
     abstract: >-
