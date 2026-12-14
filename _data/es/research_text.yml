@@ -88,23 +88,18 @@ entries:
     keywords: "avisos de empleo; medición a partir de texto; seniority; puestos de entrada; IA generativa; modelos de lenguaje de gran escala; identificación parcial."
   tipping-point:
     abstract: >-
-      La posibilidad de aceptar un soborno atrae a quienes lo aceptarían y aleja a quienes tendrían que seguir
-      rechazándolo. Estudio ambos efectos en un modelo de elección ocupacional en el que el costo de resistir
-      responde al soborno, que se recibe en el momento, y no a una sanción que llega después. Primero, considérese
-      un soborno sin sanciones y supóngase que algunas personas con una integridad casi nula están cerca de la
-      indiferencia respecto de ingresar. Un soborno pequeño reduce entonces la cantidad de personas que quieren un
-      empleo público cuando la proporción del valor de la honestidad que se percibe en el momento de elegir es lo
-      bastante baja, y el umbral depende, a primer orden, de los dos parámetros de la tentación, no de la
-      distribución de tipos. Segundo, el tamaño no revela la composición: donde un aumento marginal del soborno deja
-      la dotación sin cambios, reemplaza ingresantes honestos por corruptos, y cerca de ese punto el sector puede
-      achicarse y empeorar a la vez. Tercero, entre reformas que reducen en la misma medida la ganancia neta de la
-      corrupción, eliminar la oportunidad deja una proporción de corruptos no mayor que una sanción diferida, con un
-      salario dado y con un número fijo de puestos; con puestos fijos, un costo de resistir lineal o convexo y
-      reformas pequeñas, dejar que las personas elijan si ingresar solo puede reducir la ventaja relativa de la
-      prevención. Con sobornos que aumentan con la proporción de corruptos entre quienes ocupan los puestos, el
-      ordenamiento se traslada a los estados estacionarios, y la prevención puede eliminar un estado estacionario de
-      alta corrupción que una sanción equivalente mantiene.
-    keywords: "selección ocupacional; autocontrol y tentación; corrupción; disuasión; mercados laborales del sector público; equilibrios múltiples."
+      ¿Por qué alguien evitaría un empleo público por un soborno que rechazaría? Resistirlo puede ser costoso. Sin
+      sanciones, y con una densidad positiva y suave de trabajadores casi sin motivación en el margen de ingreso,
+      rentas pequeñas reducen las postulaciones a un salario prefijado solo más allá de un punto de inflexión, que
+      exige que las rentas pesen en la tentación más del doble que en la reflexión. Comparo recortar las
+      oportunidades de corrupción con aumentar las sanciones esperadas, manteniendo igual la ganancia neta de la
+      corrupción. Aun cuando la conducta de cada trabajador es la misma con ambas políticas, el reclutamiento puede
+      explicar toda la diferencia en corrupción. Con puestos fijos y un salario de equilibrio, el reclutamiento
+      también puede invertir cuál de los dos instrumentos evita más corrupción por dólar de gasto no salarial. Un
+      costo de rechazo común, calibrado para reproducir cada decisión de corrupción, descarta esta inversión; la
+      resistencia costosa la permite porque su costo cae con la motivación y se anula para los trabajadores no
+      tentados.
+    keywords: "selección ocupacional; autocontrol y tentación; corrupción; disuasión; mercados laborales del sector público."
   crime-voting:
     abstract: >-
       Este trabajo estudia cómo la exposición a noticias policiales geolocalizadas incide en el comportamiento
@@ -133,11 +128,11 @@ entries:
       ciento de las parejas con un nacimiento en la semana previa a la elección y en el 6 por ciento de las que
       tienen un nacimiento en las cuatro semanas posteriores. Con efectos fijos por elección, estimo un faltante de
       33,9 votos cada 100 parejas en el primer grupo. La proporción de parejas en las que votan ambos es 23,6 puntos
-      porcentuales menor, mientras que la proporción en la que no vota ninguno es 10,3 puntos mayor, una estimación
+      porcentuales menor. La proporción en la que no vota ninguno es 10,3 puntos mayor, aunque esta estimación es
       menos robusta al ajuste por comparaciones múltiples. Los padres, que no pueden votar en el hospital como
       acompañantes, explican el 38 por ciento del faltante. Cuando limito el grupo de comparación a los nacimientos
-      de la semana posterior a la elección, el faltante es de 23,8 votos cada 100 parejas y el aumento estimado de
-      la abstención conjunta es impreciso.
+      de la semana posterior a la elección, el aumento de la abstención conjunta es menor e impreciso, pero el
+      faltante es de 23,8 votos cada 100 parejas y la proporción en la que votan ambos es 17,5 puntos menor.
     keywords: "participación electoral; costos del voto; nacimiento; parejas; hogar; género."
   childcare-turnout:
     abstract: >-

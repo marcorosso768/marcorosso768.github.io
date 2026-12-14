@@ -82,21 +82,16 @@ entries:
     keywords: "job postings; text-derived measurement; seniority; entry-level work; generative AI; large language models; partial identification."
   tipping-point:
     abstract: >-
-      A chance to take a bribe attracts the people who would take it and repels the people who would have to keep
-      refusing it. I study both effects in a model of occupational choice in which the cost of resisting responds to
-      the bribe, received now, and not to a sanction that comes later. First, consider a bribe without sanctions,
-      and suppose some people with almost no integrity are close to indifferent about entering. A small bribe then
-      reduces the number of people who want a public job when the share of the value of honesty felt at the moment
-      of choice is low enough, and the threshold depends, to leading order, on the two parameters of temptation, not
-      on the distribution of types. Second, size does not reveal composition: where a marginal increase in the bribe
-      leaves the headcount unchanged, it replaces honest entrants with corrupt ones, and close to that point the
-      sector can shrink and worsen together. Third, for reforms that lower the net gain from corruption by the same
-      amount, removing the opportunity leaves a corrupt share no higher than a deferred sanction does, at a given
-      wage and with a fixed number of posts; with fixed posts, a cost of resisting that is linear or convex, and
-      small reforms, letting people choose whether to enter can only shrink the relative advantage of prevention.
-      With bribes that rise with the share of corrupt incumbents, the ranking extends to steady states, and
-      prevention can remove a high-corruption steady state that an equal sanction preserves.
-    keywords: "occupational selection; self-control and temptation; corruption; deterrence; public-sector labor markets; multiple equilibria."
+      Why would someone avoid a public job because of a bribe she would refuse? Resisting it can be costly. Without
+      sanctions, and with a smooth positive density of nearly unmotivated workers at the entry margin, small rents
+      reduce applications at a posted wage only beyond a tipping point, which requires rents to weigh more than
+      twice as heavily in temptation as on reflection. I compare cutting corruption opportunities with raising
+      expected sanctions, holding the net gain from corruption equal. Even when every worker’s conduct is the same
+      under both policies, recruitment can account for the entire difference in corruption. With fixed posts and a
+      clearing wage, recruitment can also reverse which instrument averts more corruption per dollar of nonpayroll
+      spending. A common refusal cost calibrated to reproduce every corruption decision rules out this reversal;
+      costly resistance permits it because its cost falls with motivation and vanishes for untempted workers.
+    keywords: "occupational selection; self-control and temptation; corruption; deterrence; public-sector labor markets."
   crime-voting:
     abstract: >-
       This paper studies how exposure to geolocated crime-related news shapes individual voting behavior in
@@ -120,11 +115,12 @@ entries:
       always the child’s father, in four elections in Bologna, Italy (2004–2013). Neither partner votes in 17
       percent of couples with a birth in the week before the election and in 6 percent of those with a birth in the
       four weeks after. With election fixed effects, I estimate a shortfall of 33.9 votes per 100 couples in the
-      first group. The share of couples in which both vote is 23.6 percentage points lower, while the share in which
-      neither votes is 10.3 points higher, an estimate that is less robust to adjustment for multiple testing.
+      first group. The share of couples in which both vote is 23.6 percentage points lower. The share in which
+      neither votes is 10.3 points higher, although this estimate is less robust to adjustment for multiple testing.
       Fathers, who cannot vote in the hospital as accompanying partners, account for 38 percent of the shortfall.
-      When I limit the comparison group to births in the week after the election, the shortfall is 23.8 votes per
-      100 couples, and the estimated increase in joint abstention is imprecise.
+      When I limit the comparison group to births in the week after the election, the rise in joint abstention is
+      smaller and imprecise, but the shortfall is 23.8 votes per 100 couples and the share in which both vote is
+      17.5 points lower.
     keywords: "voter turnout; voting costs; childbirth; couples; household; gender."
   childcare-turnout:
     abstract: >-
