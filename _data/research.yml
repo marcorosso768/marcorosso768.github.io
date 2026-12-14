@@ -6,7 +6,6 @@
 #   icon: working_paper | wip | publication | thesis
 #   title, url (link del titolo: la versione pubblica del paper), coauthors (chiavi di _data/people.yml)
 #   series (riga sotto i coautori), series_url (link sul nome della serie), isbn, ssrn (link alla pagina SSRN)
-#   badge: forza il riquadro (wp | draft), altrimenti WP se c'è url e Draft se no
 #   status: stato del paper (submitted…), etichetta a riquadro dopo il titolo; testo in labels.status delle lingue
 #   coverage: chi ha ripreso il paper fuori dall'accademia (name, url, date AAAA-MM-GG: tra parentesi mese e anno),
 #   riga secondaria sotto la serie
@@ -115,7 +114,6 @@ entries:
   crime-voting:
     icon: "working_paper"
     title: "Crime Perception and Voting Behavior: Evidence from Individual Data"
-    badge: "wp" # WP anche senza versione pubblica
     coauthors: [prarolo]
     links:
       - { type: draft_request }
