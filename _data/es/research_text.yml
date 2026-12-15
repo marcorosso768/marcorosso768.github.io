@@ -89,16 +89,16 @@ entries:
   tipping-point:
     abstract: >-
       ¿Por qué alguien evitaría un empleo público por un soborno que rechazaría? Resistirlo puede ser costoso. Sin
-      sanciones, y con una densidad positiva y suave de trabajadores casi sin motivación en el margen de ingreso,
-      rentas pequeñas reducen las postulaciones a un salario prefijado solo más allá de un punto de inflexión, que
-      exige que las rentas pesen en la tentación más del doble que en la reflexión. Comparo recortar las
-      oportunidades de corrupción con aumentar las sanciones esperadas, manteniendo igual la ganancia neta de la
-      corrupción. Aun cuando la conducta de cada trabajador es la misma con ambas políticas, el reclutamiento puede
-      explicar toda la diferencia en corrupción. Con puestos fijos y un salario de equilibrio, el reclutamiento
-      también puede invertir cuál de los dos instrumentos evita más corrupción por dólar de gasto no salarial. Un
-      costo de rechazo común, calibrado para reproducir cada decisión de corrupción, descarta esta inversión; la
-      resistencia costosa la permite porque su costo cae con la motivación y se anula para los trabajadores no
-      tentados.
+      sanciones y bajo condiciones de regularidad, las rentas ilícitas pequeñas reducen las postulaciones solo más
+      allá de un punto de inflexión, que exige que pesen en la tentación más del doble que en la reflexión. Comparo
+      recortar las oportunidades de corrupción con aumentar las sanciones esperadas, manteniendo igual la ganancia
+      neta de la corrupción de cada trabajador. Recortar las oportunidades funciona al menos igual de bien, y toda
+      su ventaja puede provenir de quién se postula, con la conducta sin cambios; una evaluación sobre funcionarios
+      contratados bajo la sanción puede no detectarla. Para reformas marginales con puestos fijos, el reclutamiento
+      puede invertir cuál de los dos instrumentos evita más corrupción por dólar. Un costo de rechazo común a todos
+      los trabajadores y ajustado a cada decisión de corrupción bajo ambas reformas descarta esta inversión. La
+      resistencia costosa puede producirla, porque su costo cae con la motivación y se anula para los trabajadores
+      no tentados.
     keywords: "selección ocupacional; autocontrol y tentación; corrupción; disuasión; mercados laborales del sector público."
   crime-voting:
     abstract: >-
@@ -121,18 +121,17 @@ entries:
   childbirth-turnout:
     abstract: >-
       Donde se vota en persona en días fijos, el nacimiento de un hijo puede alejar de las urnas a ambos
-      progenitores. Las tasas de participación calculadas por separado para madres y padres muestran cuántos votos
-      emiten en promedio las parejas, pero no cuán a menudo no vota ninguno de los dos. Vinculo las fechas exactas
-      de nacimiento con los registros de participación de las madres y de sus parejas convivientes, casi siempre el
-      padre del bebé, en cuatro elecciones en Bolonia, Italia (2004–2013). No vota ninguno de los dos en el 17 por
-      ciento de las parejas con un nacimiento en la semana previa a la elección y en el 6 por ciento de las que
-      tienen un nacimiento en las cuatro semanas posteriores. Con efectos fijos por elección, estimo un faltante de
-      33,9 votos cada 100 parejas en el primer grupo. La proporción de parejas en las que votan ambos es 23,6 puntos
-      porcentuales menor. La proporción en la que no vota ninguno es 10,3 puntos mayor, aunque esta estimación es
-      menos robusta al ajuste por comparaciones múltiples. Los padres, que no pueden votar en el hospital como
-      acompañantes, explican el 38 por ciento del faltante. Cuando limito el grupo de comparación a los nacimientos
-      de la semana posterior a la elección, el aumento de la abstención conjunta es menor e impreciso, pero el
-      faltante es de 23,8 votos cada 100 parejas y la proporción en la que votan ambos es 17,5 puntos menor.
+      progenitores. Las tasas de participación calculadas por separado determinan el promedio de votos por pareja,
+      pero no cuán a menudo no vota ninguno de los dos. Vinculo las fechas exactas de nacimiento con los registros
+      de participación de las madres y de sus parejas convivientes, casi siempre el padre del bebé, en cuatro
+      elecciones en Bolonia, Italia. No vota ninguno de los dos en el 17 por ciento de las parejas con un nacimiento
+      en la semana previa a la elección, frente al 6 por ciento de las que tienen un nacimiento en las cuatro
+      semanas posteriores. Con efectos fijos por elección, estimo un faltante de 33,9 votos cada 100 parejas,
+      explicado sobre todo por una menor proporción de parejas en las que votan ambos. El aumento estimado de la
+      abstención conjunta es menos robusto al ajuste por comparaciones múltiples. Los padres, que no pueden votar en
+      el hospital como acompañantes, explican más de un tercio de los votos perdidos. Si extender a ellos el voto en
+      el hospital reduciría la proporción de parejas en las que no vota ninguno solo puede medirse vinculando los
+      registros de participación de ambos miembros de la pareja.
     keywords: "participación electoral; costos del voto; nacimiento; parejas; hogar; género."
   childcare-turnout:
     abstract: >-

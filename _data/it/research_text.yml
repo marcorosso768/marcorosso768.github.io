@@ -88,16 +88,16 @@ entries:
   tipping-point:
     abstract: >-
       Perché qualcuno dovrebbe rinunciare a un impiego pubblico per una tangente che rifiuterebbe? Resisterle può
-      essere costoso. Senza sanzioni, e con una densità positiva e regolare di lavoratori quasi privi di motivazione
-      al margine d’ingresso, rendite piccole riducono le candidature a un salario prefissato solo oltre un punto di
-      svolta, che richiede che le rendite pesino nella tentazione più del doppio di quanto pesano a mente fredda.
-      Confronto la riduzione delle opportunità di corruzione con l’aumento delle sanzioni attese, a parità di
-      guadagno netto dalla corruzione. Anche quando il comportamento di ogni lavoratore è lo stesso con entrambe le
-      politiche, il reclutamento può spiegare l’intera differenza di corruzione. Con posti fissi e un salario di
-      equilibrio, il reclutamento può anche invertire quale dei due strumenti evita più corruzione per dollaro di
-      spesa non salariale. Un costo di rifiuto uguale per tutti, calibrato per riprodurre ogni decisione di
-      corruzione, esclude questa inversione; la resistenza costosa la rende possibile perché il suo costo diminuisce
-      con la motivazione e si annulla per i lavoratori non tentati.
+      essere costoso. Senza sanzioni e sotto condizioni di regolarità, piccole rendite illecite riducono le
+      candidature solo oltre un punto di svolta, che richiede che pesino nella tentazione più del doppio di quanto
+      pesano a mente fredda. Confronto la riduzione delle opportunità di corruzione con l’aumento delle sanzioni
+      attese, a parità di guadagno netto dalla corruzione per ogni lavoratore. Ridurre le opportunità funziona
+      almeno altrettanto bene, e tutto il suo vantaggio può venire da chi si candida, a parità di comportamento; una
+      valutazione condotta sui funzionari assunti sotto la sanzione può non coglierlo. Per riforme marginali con
+      posti fissi, il reclutamento può invertire quale dei due strumenti evita più corruzione per dollaro speso. Un
+      costo di rifiuto uguale per tutti i lavoratori e calibrato su ogni decisione di corruzione con entrambe le
+      riforme esclude questa inversione. La resistenza costosa può produrla, perché il suo costo diminuisce con la
+      motivazione e si annulla per i lavoratori non tentati.
     keywords: "selezione occupazionale; autocontrollo e tentazione; corruzione; deterrenza; mercato del lavoro nel settore pubblico."
   crime-voting:
     abstract: >-
@@ -120,18 +120,17 @@ entries:
   childbirth-turnout:
     abstract: >-
       Dove si vota di persona in giorni prestabiliti, la nascita di un figlio può tenere lontani dalle urne entrambi
-      i genitori. I tassi di partecipazione calcolati separatamente per madri e padri dicono quanti voti esprimono
-      in media le coppie, ma non quanto spesso non vota nessuno dei due genitori. Collego le date di nascita esatte
-      ai dati sulla partecipazione al voto delle madri e dei loro partner conviventi, quasi sempre il padre del
-      bambino, in quattro elezioni a Bologna (2004–2013). Non vota nessuno dei due partner nel 17 per cento delle
-      coppie con una nascita nella settimana precedente le elezioni e nel 6 per cento di quelle con una nascita
-      nelle quattro settimane successive. Con effetti fissi per elezione, stimo per il primo gruppo un calo di 33,9
-      voti ogni 100 coppie. La quota di coppie in cui votano entrambi è inferiore di 23,6 punti percentuali. La
-      quota in cui non vota nessuno è superiore di 10,3 punti, anche se questa stima è meno robusta alla correzione
-      per test multipli. I padri, che non possono votare in ospedale come accompagnatori, spiegano il 38 per cento
-      del calo. Se limito il gruppo di confronto alle nascite della settimana successiva alle elezioni, l’aumento
-      dell’astensione congiunta è più piccolo e impreciso, ma il calo è di 23,8 voti ogni 100 coppie e la quota di
-      coppie in cui votano entrambi è inferiore di 17,5 punti.
+      i genitori. I tassi di partecipazione calcolati separatamente determinano il numero medio di voti per coppia,
+      ma non quanto spesso non vota nessuno dei due genitori. Collego le date di nascita esatte ai dati sulla
+      partecipazione al voto delle madri e dei loro partner conviventi, quasi sempre il padre del bambino, in
+      quattro elezioni a Bologna. Non vota nessuno dei due partner nel 17 per cento delle coppie con una nascita
+      nella settimana precedente le elezioni, contro il 6 per cento di quelle con una nascita nelle quattro
+      settimane successive. Con effetti fissi per elezione, stimo un calo di 33,9 voti ogni 100 coppie, dovuto
+      soprattutto a una quota più bassa di coppie in cui votano entrambi. L’aumento stimato dell’astensione
+      congiunta è meno robusto alla correzione per test multipli. I padri, che non possono votare in ospedale come
+      accompagnatori, spiegano più di un terzo dei voti persi. Se estendere a loro il voto in ospedale ridurrebbe la
+      quota di coppie in cui non vota nessuno dei due si può misurare solo collegando i dati sulla partecipazione
+      dei due partner.
     keywords: "partecipazione elettorale; costi del voto; nascita; coppie; famiglia; genere."
   childcare-turnout:
     abstract: >-

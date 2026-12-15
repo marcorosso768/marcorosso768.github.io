@@ -83,14 +83,15 @@ entries:
   tipping-point:
     abstract: >-
       Why would someone avoid a public job because of a bribe she would refuse? Resisting it can be costly. Without
-      sanctions, and with a smooth positive density of nearly unmotivated workers at the entry margin, small rents
-      reduce applications at a posted wage only beyond a tipping point, which requires rents to weigh more than
-      twice as heavily in temptation as on reflection. I compare cutting corruption opportunities with raising
-      expected sanctions, holding the net gain from corruption equal. Even when every worker’s conduct is the same
-      under both policies, recruitment can account for the entire difference in corruption. With fixed posts and a
-      clearing wage, recruitment can also reverse which instrument averts more corruption per dollar of nonpayroll
-      spending. A common refusal cost calibrated to reproduce every corruption decision rules out this reversal;
-      costly resistance permits it because its cost falls with motivation and vanishes for untempted workers.
+      sanctions and under regularity conditions, small illegal rents reduce applications only beyond a tipping
+      point, which requires them to weigh more than twice as heavily in temptation as on reflection. I compare
+      cutting corruption opportunities with raising expected sanctions, holding each worker’s net gain from
+      corruption equal. Cutting opportunities does at least as well, and its entire advantage can come from who
+      applies, with unchanged conduct; an evaluation on officials hired under the sanction can miss it. For marginal
+      reforms with fixed posts, recruitment can reverse which instrument averts more corruption per dollar. A
+      refusal cost common to all workers and matched to every corruption decision under both reforms rules out this
+      reversal. Costly resistance can produce it, because its cost falls with motivation and vanishes for untempted
+      workers.
     keywords: "occupational selection; self-control and temptation; corruption; deterrence; public-sector labor markets."
   crime-voting:
     abstract: >-
@@ -110,17 +111,15 @@ entries:
   childbirth-turnout:
     abstract: >-
       Where people vote in person on fixed days, childbirth can keep both parents from the polls. Separate turnout
-      rates for mothers and fathers reveal how many votes couples cast on average but leave open how often neither
-      parent votes. I link exact birth dates to turnout records for mothers and their co-resident partners, nearly
-      always the child’s father, in four elections in Bologna, Italy (2004–2013). Neither partner votes in 17
-      percent of couples with a birth in the week before the election and in 6 percent of those with a birth in the
-      four weeks after. With election fixed effects, I estimate a shortfall of 33.9 votes per 100 couples in the
-      first group. The share of couples in which both vote is 23.6 percentage points lower. The share in which
-      neither votes is 10.3 points higher, although this estimate is less robust to adjustment for multiple testing.
-      Fathers, who cannot vote in the hospital as accompanying partners, account for 38 percent of the shortfall.
-      When I limit the comparison group to births in the week after the election, the rise in joint abstention is
-      smaller and imprecise, but the shortfall is 23.8 votes per 100 couples and the share in which both vote is
-      17.5 points lower.
+      rates determine average votes per couple but not how often neither parent votes. I link exact birth dates to
+      turnout records for mothers and their co-resident partners, nearly always the child’s father, in four
+      elections in Bologna, Italy. Neither partner votes in 17 percent of couples with a birth in the week before
+      the election, compared with 6 percent of those with a birth in the four weeks after. With election fixed
+      effects, I estimate a shortfall of 33.9 votes per 100 couples, mostly accounted for by a lower share of
+      couples in which both vote. The estimated rise in joint abstention is less robust to adjustment for multiple
+      testing. Fathers, who cannot vote in the hospital as accompanying partners, account for more than a third of
+      the lost votes. Whether extending the hospital vote to them would reduce the share of couples in which neither
+      partner votes can be measured only by linking the partners’ turnout records.
     keywords: "voter turnout; voting costs; childbirth; couples; household; gender."
   childcare-turnout:
     abstract: >-
