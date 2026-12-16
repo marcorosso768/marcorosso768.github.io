@@ -293,6 +293,10 @@ introduction_to_behavioral_economics:
           title: "Volunteer’s Dilemma, Common Pool Resources, and Asset Markets"
           prefix: "Tutorial 5"
           solution: "tutorial_5_step_by_step.pdf"
+        - file: "tutorial_6.pdf"
+          title: "Mid-term Practice, Behavioral Finance, Bank Runs, and Savings"
+          prefix: "Tutorial 6"
+          solution: "tutorial_6_step_by_step.pdf"
 microeconomics:
   folder: /assets/teaching_material/instructor/clea_microeconomia/
   sections:
@@ -577,6 +581,10 @@ microeconomics_economics_and_finance:
           title: "Preferences, Demand, and Labour Supply"
           prefix: "Revision Session 1"
           solution: "revision_session_1_with_solutions.pdf"
+        - file: "revision_session_2.pdf"
+          title: "Technology, Costs, and Monopoly"
+          prefix: "Revision Session 2"
+          solution: "revision_session_2_with_solutions.pdf"
 ta_econometrics:
   # Econometrics (CLABE), Margherita Fort: esercitazioni in R (tutor didattico, Tutoring Activities in the Statistics and Data Area)
   folder: /assets/teaching_material/teaching_assistant/clabe_econometrics/
