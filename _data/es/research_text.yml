@@ -69,23 +69,21 @@ entries:
     keywords: "IA generativa; ChatGPT; demanda laboral; seniority; avisos de empleo; diferencias en diferencias."
   labels-outcomes:
     abstract: >-
-      Una etiqueta leída en el texto de un aviso de empleo es un resultado: las empresas pueden cambiar la
-      redacción sin cambiar el puesto. La seniority es una etiqueta de ese tipo, así que una estimación de
-      diferencias en diferencias sobre un conteo de avisos etiquetados como junior mezcla un componente de demanda
-      publicada con un componente de etiquetado, debido a la redacción, al formato del texto y a los errores del clasificador. La
-      proporción de avisos que un clasificador etiqueta identifica como máximo el componente de etiquetado común;
-      el resto requiere etiquetas de referencia en cada celda definida por grupo de tratamiento, período y nivel
-      asignado, incluidos los avisos sin etiqueta. Proponemos un estimador y una regla de asignación que favorece
-      los estratos grandes y ruidosos. Sobre más de 300 millones de avisos de Estados Unidos, después del lanzamiento de
-      ChatGPT la tasa de etiquetado de un clasificador basado en reglas se mueve menos de un punto logarítmico en
-      el panel de la aplicación empírica, sin diferenciarse de cero; en un panel por ocupación y sector, una tasa
-      basada en los años de experiencia requeridos, reconstruida a partir del texto, sube alrededor de 5 puntos
-      logarítmicos desde la pandemia. Con 252 etiquetas humanas, el cambio corregido en la proporción junior queda
-      indeterminado: su signo depende de la lectura del modelo que se usa como insumo. En las simulaciones,
-      errores fijos del clasificador generan un componente específico de cada nivel de alrededor de −15 puntos
-      logarítmicos con las tasas de error supuestas, y las muestras de validación del tamaño habitual rara vez
-      distinguen un reetiquetado de su ausencia.
-    keywords: "avisos de empleo; medición a partir de texto; seniority; puestos de entrada; IA generativa; modelos de lenguaje de gran escala; identificación parcial."
+      ¿Una caída de los avisos de empleo etiquetados como junior es una caída de los puestos junior, o un cambio en
+      la forma en que las empresas los describen? Los atributos leídos del texto son resultados: quienes escriben el
+      texto pueden cambiar la redacción sin cambiar lo que describe. Para los estimadores lineales en el resultado
+      con ponderaciones que no dependen de él, como las diferencias en diferencias, la estimación sobre el logaritmo
+      de un conteo etiquetado suma el contraste en el logaritmo del conteo latente, un componente de etiquetado
+      debido a cambios en la forma en que se lee el texto y un término mecánico: un clasificador cuyos errores se
+      mantienen fijos igual desplaza el conteo cuando cambia la composición de los documentos. La proporción de
+      documentos que reciben una etiqueta no puede detectar un reetiquetado entre niveles. Una muestra de validación
+      con etiquetas de referencia en cada celda del diseño, incluidos los documentos sin etiqueta, separa los tres
+      términos si la lectura de referencia no se ve afectada por el tratamiento; una cota de quiebre da la
+      proporción de avisos junior, entre los que el lector de referencia clasifica como no junior, a partir de la
+      cual una caída puede desaparecer. En más de 300 millones de avisos de Estados Unidos en torno al lanzamiento
+      de ChatGPT, la tasa de etiquetado de un clasificador basado en reglas se mueve como máximo un dos por ciento,
+      pero 252 etiquetas humanas no permiten saber si la proporción junior latente cayó.
+    keywords: "medición a partir de texto; errores de clasificación; muestras de validación; identificación parcial; avisos de empleo; seniority; IA generativa."
   tipping-point:
     abstract: >-
       ¿Por qué alguien evitaría un empleo público por un soborno que rechazaría? Resistirlo puede ser costoso. Sin

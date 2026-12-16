@@ -67,19 +67,19 @@ entries:
     keywords: "generative AI; ChatGPT; labor demand; seniority; job postings; difference-in-differences."
   labels-outcomes:
     abstract: >-
-      A label read from the text of a job posting is an outcome: firms can change the wording without changing the
-      position. Seniority is such a label, so a difference-in-differences estimate on a labeled junior count mixes
-      a posted-demand component with a labeling component, from wording, text format and classifier errors. The share of
-      postings a classifier labels identifies at most the common labeling component; the rest requires reference
-      labels in every cell of treatment group, period and assigned tier, unlabeled postings included. We give an
-      estimator and an allocation rule favoring large, noisy strata. On over 300 million U.S. postings, a rule-based
-      classifier’s labeling rate moves by under one log point on the application panel after ChatGPT’s release,
-      not distinguishably from zero; on an occupation-by-industry panel, a stated-years rate reproduced from the
-      text rises by about 5 log points from the pandemic on. With 252 human labels, the corrected junior-share
-      change is undetermined: its sign depends on the model reading used as input. In simulations, fixed
-      classifier errors produce a tier-specific component of about −15 log points at assumed error rates, and
-      usual-size validation samples rarely tell a relabeling from none.
-    keywords: "job postings; text-derived measurement; seniority; entry-level work; generative AI; large language models; partial identification."
+      Is a fall in job postings labeled junior a fall in junior positions, or a change in how firms describe them?
+      Attributes read from text are outcomes: the units that write the text can change the wording without changing
+      what it describes. For estimators linear in the outcome with weights that do not depend on it, such as a
+      difference in differences, the estimate on the logarithm of a labeled count sums the contrast in the log
+      latent count, a labeling component from changes in how the text is read, and a mechanical term: a classifier
+      whose errors stay fixed still shifts the count when the mix of documents changes. The share of documents that
+      receive a label cannot detect relabeling between tiers. A validation sample with reference labels in every
+      cell of the design, unlabeled documents included, separates the three terms if the reference reading is
+      unaffected by the treatment; a breakdown bound gives the share of junior postings, among those the reference
+      reader calls non-junior, at which a decline can vanish. In over 300 million U.S. postings around the release
+      of ChatGPT, a rule-based classifier’s labeling rate moves by at most two percent, but 252 human labels cannot
+      tell whether the latent junior share fell.
+    keywords: "text-derived measurement; misclassification; validation samples; partial identification; job postings; seniority; generative AI."
   tipping-point:
     abstract: >-
       Why would someone avoid a public job because of a bribe she would refuse? Resisting it can be costly. Without

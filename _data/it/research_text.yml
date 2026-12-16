@@ -69,22 +69,21 @@ entries:
     keywords: "IA generativa; ChatGPT; domanda di lavoro; seniority; annunci di lavoro; differenze nelle differenze."
   labels-outcomes:
     abstract: >-
-      Un’etichetta ricavata dal testo di un annuncio di lavoro è un esito: le imprese possono cambiare la
-      formulazione senza cambiare la posizione. La seniority è un’etichetta di questo tipo, per cui una stima a
-      differenze nelle differenze su un conteggio di annunci etichettati come junior mescola una componente di
-      domanda espressa negli annunci con una componente di etichettatura, dovuta alla formulazione, al formato del testo e agli errori del classificatore. La quota di annunci che un classificatore etichetta identifica al più la componente di
-      etichettatura comune; il resto richiede etichette di riferimento in ogni cella definita da gruppo di
-      trattamento, periodo e livello assegnato, compresi gli annunci senza etichetta. Proponiamo uno stimatore e
-      una regola di allocazione che privilegia gli strati grandi e rumorosi. Su oltre 300 milioni di annunci
-      statunitensi, dopo il rilascio di ChatGPT il tasso di etichettatura di un classificatore basato su regole si
-      sposta di meno di un punto logaritmico nel panel dell’applicazione empirica, in modo non distinguibile da
-      zero; in un panel per occupazione e settore, un tasso basato sugli anni di esperienza richiesti, ricostruito
-      dal testo, aumenta di circa 5 punti logaritmici dalla pandemia in poi. Con 252 etichette umane, la
-      variazione corretta della quota junior resta indeterminata: il suo segno dipende dalla lettura del modello
-      usata come input. Nelle simulazioni, errori fissi del classificatore producono una componente specifica per
-      livello di circa −15 punti logaritmici ai tassi di errore ipotizzati, e campioni di validazione di
-      dimensioni consuete raramente distinguono una rietichettatura dalla sua assenza.
-    keywords: "annunci di lavoro; misure derivate dal testo; seniority; posizioni di ingresso; IA generativa; modelli linguistici di grandi dimensioni; identificazione parziale."
+      Un calo degli annunci di lavoro etichettati come junior è un calo delle posizioni junior, o un cambiamento nel
+      modo in cui le imprese le descrivono? Gli attributi letti dal testo sono esiti: chi scrive il testo può
+      cambiarne la formulazione senza cambiare ciò che descrive. Per gli stimatori lineari nell’esito con pesi che
+      non dipendono da esso, come le differenze nelle differenze, la stima sul logaritmo di un conteggio etichettato
+      somma il contrasto nel logaritmo del conteggio latente, una componente di etichettatura dovuta ai cambiamenti
+      nel modo in cui il testo viene letto, e un termine meccanico: un classificatore i cui errori restano fissi
+      sposta comunque il conteggio quando cambia la composizione dei documenti. La quota di documenti che ricevono
+      un’etichetta non può rilevare una rietichettatura tra livelli. Un campione di validazione con etichette di
+      riferimento in ogni cella del disegno, compresi i documenti senza etichetta, separa i tre termini se la
+      lettura di riferimento non è influenzata dal trattamento; un limite di breakdown indica la quota di annunci
+      junior, tra quelli che il lettore di riferimento classifica come non junior, alla quale un calo può
+      annullarsi. Su oltre 300 milioni di annunci statunitensi attorno al rilascio di ChatGPT, il tasso di
+      etichettatura di un classificatore basato su regole si sposta al massimo del due per cento, ma 252 etichette
+      umane non bastano a stabilire se la quota junior latente sia diminuita.
+    keywords: "misure derivate dal testo; errori di classificazione; campioni di validazione; identificazione parziale; annunci di lavoro; seniority; IA generativa."
   tipping-point:
     abstract: >-
       Perché qualcuno dovrebbe rinunciare a un impiego pubblico per una tangente che rifiuterebbe? Resisterle può

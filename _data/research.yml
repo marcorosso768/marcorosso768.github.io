@@ -81,7 +81,7 @@ entries:
 
   labels-outcomes:
     icon: "working_paper"
-    title: "Labels Are Outcomes: Measuring Seniority in Job Postings around the Release of ChatGPT"
+    title: "Labels Are Outcomes: Estimating Effects When the Text Responds to the Treatment"
     coauthors: [cerina, nobili]
     links:
       - { type: draft_request }
