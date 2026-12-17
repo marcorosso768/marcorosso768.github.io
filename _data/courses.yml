@@ -597,6 +597,10 @@ ta_econometrics:
           title: "Panel Data and Binary Dependent Variables in R"
           prefix: "Tutorial 1"
           solution: "tutorial_1/tutorial_1_with_solutions.pdf"
+        - file: "tutorial_2/tutorial_2.pdf"
+          title: "Instrumental Variables in R"
+          prefix: "Tutorial 2"
+          solution: "tutorial_2/tutorial_2_with_solutions.pdf"
     - key: r-scripts
       id: content-1
       icon: fa-solid fa-code
@@ -606,12 +610,17 @@ ta_econometrics:
           prefix: "Tutorial 1"
           solution: "tutorial_1/tutorial_1_solutions.R"
           download: true
+        - file: "tutorial_2/tutorial_2.R"
+          title: "Instrumental Variables.R"
+          prefix: "Tutorial 2"
+          solution: "tutorial_2/tutorial_2_solutions.R"
+          download: true
     - key: data
       id: content-2
       icon: fa-solid fa-database
       items:
         - file: "tutorial_1/firms.csv"
           title: "Firms, 2019–2023"
-          prefix: "Tutorial 1"
+          prefix: "Tutorials 1–2"
           download: true
           details: firms
