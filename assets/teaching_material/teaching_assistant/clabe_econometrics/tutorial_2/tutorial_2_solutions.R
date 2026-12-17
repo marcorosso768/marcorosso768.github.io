@@ -109,7 +109,7 @@ coef(m3)["log(employees)"] + c(-2.576, 2.576) * m3$std.error["log(employees)"]
 
 #--- B4. Constant returns to scale in (3): H0: b_employees + b_capital = 1
 linearHypothesis(m3, "log(employees) + log(capital) = 1", test = "Chisq")
-# q x F = 7.00, p-value 0.008: rejected at 5% (sum 0.913: decreasing returns)
+# q x F = 7.00 > 6.63, p-value 0.008: rejected at 5% and at 1% (sum 0.913: decreasing returns)
 
 #--- DEEP DIVE 3. Polynomials and interactions  (ready to run)
 b <- coef(m3)
@@ -133,7 +133,7 @@ round(cbind(OLS = coef(m1)[2], TSLS_3 = coef(m3)[2], TSLS_4 = coef(m4)[2]), 3)
 # B6: ln(wage) -1.25 in the first stage: 1% higher labour cost, 1.25% fewer
 #     workers -> relevant instrument
 # B7 correct: first-stage F > 10 (118.41); J in (4) rejected at 1% (140.2);
-#     CRS rejected at 5% in (3) (7.00); (4) close to OLS (0.976 vs 1.018).
+#     CRS rejected at 5% in (3) (7.00; also at 1%); (4) close to OLS (0.976 vs 1.018).
 #     Wrong: "(4) is preferable because its F is larger".
 # B8 correct: mgr_educ likely invalid; wage exogenous if it affects value
 #     added only through employees; J has power if only one instrument is bad.
